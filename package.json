@@ -1,0 +1,16 @@
+{
+  "name": "depweight",
+  "version": "1.0.0",
+  "description": "Show the real cost of every dependency — size, transitive deps, vulnerabilities, and whether you actually use it",
+  "bin": {
+    "depweight": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["dependencies", "npm", "analysis", "bundle-size", "audit"],
+  "license": "MIT"
+}
